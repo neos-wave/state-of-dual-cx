@@ -1,0 +1,33 @@
+{
+  "total_brands": 100,
+  "sectors": {
+    "CX Platform": 6,
+    "Public/Regulatory": 2,
+    "SaaS": 8,
+    "UK Banking": 8,
+    "UK Charity/Advocacy": 4,
+    "UK Delivery/Logistics": 5,
+    "UK Fintech": 3,
+    "UK Government": 3,
+    "UK Healthcare": 2,
+    "UK Insurance": 6,
+    "UK Media": 6,
+    "UK Property": 3,
+    "UK Retail": 15,
+    "UK Retail (Home/DIY)": 6,
+    "UK Telecoms": 5,
+    "UK Travel": 8,
+    "UK Utilities": 10
+  },
+  "mode2_maturity": {
+    "green": 73,
+    "amber": 25,
+    "red": 2
+  },
+  "mode4_candidates": 57,
+  "brands_with_bots": 76,
+  "brands_with_ai_disclosure": 66,
+  "brands_with_developer_apis": 42,
+  "brands_with_live_chat": 81,
+  "mode34_ready": 0
+}
