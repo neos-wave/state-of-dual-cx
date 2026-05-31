@@ -1,0 +1,24 @@
+{
+  "edition": 1,
+  "version": "1.0.0",
+  "data_collected": "Q1 2026",
+  "total_brands": 100,
+  "total_sectors": 17,
+  "mode_2_maturity": {
+    "green": 73,
+    "amber": 25,
+    "red": 2
+  },
+  "headline_findings": {
+    "bots_deployed": 76,
+    "ai_disclosure": 66,
+    "live_chat": 81,
+    "developer_apis": 42,
+    "mode4_candidates": 57,
+    "mode34_ready": 0
+  },
+  "counting_convention": "A feature is counted as 'available' if its value is 'yes' OR 'login_required'. Login-gated features still count as offered by the brand.",
+  "doi": "10.5281/zenodo.20475323",
+  "license": "CC-BY-4.0",
+  "report_url": "https://neoswave.com/state-of-dual-cx/"
+}

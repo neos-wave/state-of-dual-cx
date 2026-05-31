@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "State of Dual CX — Mode 3/4 Readiness Across 100 UK Brands"
+abstract: >-
+  An independent audit of 100 UK brands across 17 sectors, assessing readiness
+  for Dual CX — service interactions where one or more parties is an AI agent.
+  The audit finds that 73% of brands have capable, disclosed AI on the
+  human-facing side, while 0% have designed for a customer's own AI making
+  contact. The accompanying open dataset documents 24 attributes per brand.
+type: dataset
+authors:
+  - family-names: "McCann"
+    given-names: "Maria"
+    affiliation: "Neos Wave"
+date-released: 2026-03-01
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://neoswave.com/state-of-dual-cx/"
+repository-code: "https://github.com/neos-wave/state-of-dual-cx"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20475323
+    description: "Zenodo DOI for the State of Dual CX, Edition 1 white paper and dataset."
+keywords:
+  - customer experience
+  - dual CX
+  - AI agents
+  - service design
+  - service handshake
+  - audit
+  - UK
